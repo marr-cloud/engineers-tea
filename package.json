@@ -6,7 +6,7 @@
         "fflate": "0.8.3"
     },
     "devDependencies": {
-        "@types/node": "26.6.6",
+        "@types/node": "26.6.11",
         "oxfmt": "0.79.0",
         "oxlint": "1.94.0",
         "typescript": "7.0.2"
