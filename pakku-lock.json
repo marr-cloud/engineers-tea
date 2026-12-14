@@ -102,7 +102,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "entityculling-neoforge-1.12.2-mc1.21.1.jar",
+                    "file_name": "entityculling-neoforge-1.12.3-mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -110,16 +110,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/8uamSG2K/entityculling-neoforge-1.12.2-mc1.21.1.jar",
-                    "id": "8uamSG2K",
+                    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/pp9lpd91/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+                    "id": "pp9lpd91",
                     "parent_id": "NNAgCjsB",
                     "hashes": {
-                        "sha512": "03d7a4484f4d05ac8ec6dafdadac1de1b7be79580e3ccb5fadc7d04ca3285355826e5f5f9e5635543ad65197e4914d0c5f3702d4b8bdb6e0f43a752c9a8b43fa",
-                        "sha1": "c99da414f58cf75b97a9e6f0f688a12e3b6ae01b"
+                        "sha512": "4cf3d3ff4ff604d40ad8695dbcda02c1bf1663a0674747f34182c2d7a06f3bcafd47719a9a434b0166f9035163037d7bac27ba5ab99003c84e5cb911d08e5e2f",
+                        "sha1": "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604"
                     },
                     "required_dependencies": [],
-                    "size": 1524256,
-                    "date_published": "2026-11-22T14:39:57.714814Z"
+                    "size": 1526850,
+                    "date_published": "2026-12-08T19:50:07.099046Z"
                 }
             ]
         },
@@ -214,24 +214,24 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "Jade-1.21.1-NeoForge-15.10.6.jar",
+                    "file_name": "Jade-1.21.1-NeoForge-15.11.0.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar",
-                    "id": "eYz2YBGT",
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/j3kLnyzH/Jade-1.21.1-NeoForge-15.11.0.jar",
+                    "id": "j3kLnyzH",
                     "parent_id": "nvQzSEkH",
                     "hashes": {
-                        "sha512": "dad9755dce8d85d914fc4df2baa0211f13e5839a71c1925fdd01f69081a95e30a2934e6273f8b01f0169adebe7a9dae57a8d904de0c4cb36dc17369bb474f0f2",
-                        "sha1": "88ee316e68900080b017f60c12162e2731924cf8"
+                        "sha512": "c26cc015e2282eaad9e8810e78bbb418cdfeb4393734ef7bcfeafa8217769fdf297b03e11613457a34f06350f8ef6984c118dfb7324f8dd22a95cbc65db4ddf4",
+                        "sha1": "10a85359f85e38b8e6fcbff4717c5c2a7c9494bf"
                     },
                     "required_dependencies": [],
-                    "size": 726853,
-                    "date_published": "2026-08-06T23:11:55.577664Z"
+                    "size": 738061,
+                    "date_published": "2026-12-08T00:01:01.217570Z"
                 }
             ]
         },
@@ -376,7 +376,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+                    "file_name": "mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -384,16 +384,16 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/V6oWFnxW/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
-                    "id": "V6oWFnxW",
+                    "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/EhHegHg5/mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+                    "id": "EhHegHg5",
                     "parent_id": "7tEfOcA7",
                     "hashes": {
-                        "sha512": "e3576344d96b4734d35c7ceb969020ef728a666b771fb6da0465d08d940daff3c48352f6f3ca989edbe7fff57737d2fea4621f6422e858f95efe9fa70b46dfb2",
-                        "sha1": "2382e29c9a0f44d4f4b9baa4cb3f6a356e048e60"
+                        "sha512": "ed1f44d0e87f5a29b1f8af4b24a93346c5377ae01849d1ec3b5ff9017ea23c2325fd589a9b133b630be73c1fd255f64852f96827d938bc682b9d7ed3fc24cfc3",
+                        "sha1": "9ccf250d2fa167a4b12634a0b273510b26e4f2de"
                     },
                     "required_dependencies": [],
-                    "size": 347249,
-                    "date_published": "2026-11-09T15:28:30.892646Z"
+                    "size": 347845,
+                    "date_published": "2026-12-14T14:35:06.044468Z"
                 }
             ]
         },
@@ -535,24 +535,24 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sodium-neoforge-0.8.14-beta.3+mc1.21.1.jar",
+                    "file_name": "sodium-neoforge-0.8.15+mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/sDssEy9Z/sodium-neoforge-0.8.14-beta.3+mc1.21.1.jar",
-                    "id": "sDssEy9Z",
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15+mc1.21.1.jar",
+                    "id": "npJ9iftz",
                     "parent_id": "AANobbMI",
                     "hashes": {
-                        "sha512": "02c707755715d3fe76523c08c63efcc04a1724517811235d4cbfb4cf6f1f5fc75b101415b0a98febc9d5ea3c0c31387cd9fc46fb1f6d641b5ab6d958187f1f14",
-                        "sha1": "cce5253d0b43c20ea8bf2c5285afe71e56c3cddb"
+                        "sha512": "6908e26136de93527135ac8985e2db6908a44f4d6177caae384a435a9cc1ca5f8f9bea8caa074ccee683284c5ee3512d30129011ae990eebacdab7a5ef8715a4",
+                        "sha1": "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e"
                     },
                     "required_dependencies": [],
-                    "size": 1298413,
-                    "date_published": "2026-11-28T21:19:38.555140Z"
+                    "size": 1298426,
+                    "date_published": "2026-12-08T16:07:21.200167Z"
                 }
             ]
         },
