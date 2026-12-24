@@ -23,7 +23,7 @@ jobs:
               with:
                   fetch-depth: 0
 
-            - uses: jdx/mise-action@v5.6.0
+            - uses: jdx/mise-action@v5.6.2
 
             - name: Cache Pakku downloads
               uses: actions/cache@v6.1.0
@@ -57,7 +57,7 @@ jobs:
 
             - name: Create GitHub Release
               id: ghrelease
-              uses: softprops/action-gh-release@v3.0.5
+              uses: softprops/action-gh-release@v3.0.6
               with:
                   tag_name: ${{ github.ref_name }}
                   name: ${{ github.ref_name }}
