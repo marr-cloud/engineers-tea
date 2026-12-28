@@ -176,7 +176,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+                    "file_name": "ImmediatelyFast-NeoForge-1.6.16+1.21.1.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -185,16 +185,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
-                    "id": "EJzmEPZV",
+                    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/I578nxbz/ImmediatelyFast-NeoForge-1.6.16+1.21.1.jar",
+                    "id": "I578nxbz",
                     "parent_id": "5ZwdcRci",
                     "hashes": {
-                        "sha512": "c115cad7b060373fc597aae08c685e2d56f173b88b792a4a2c229e222f8da293b99865e9553cf716483d3c3d6a18f31c51c5dd55be22d4625ed2c962d7b94fd0",
-                        "sha1": "f991166f7c82b493481c876e3c83c9fac4159671"
+                        "sha512": "549abcd0ea1847757fa1572e4c3b93ee93ab99555549b5fb9f9b79c44667e368a2aada6b7462b92f698ad7e67bc1321f30bc47554a134273baab3bccf0c35abf",
+                        "sha1": "a65c7290cfee7d3fab908130b1b4a40e90c1aa29"
                     },
                     "required_dependencies": [],
-                    "size": 368896,
-                    "date_published": "2026-10-13T19:56:38.884527Z"
+                    "size": 367825,
+                    "date_published": "2026-12-27T23:53:00.527782Z"
                 }
             ]
         },
@@ -413,7 +413,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
+                    "file_name": "modernfix-neoforge-5.29.2+mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -421,16 +421,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0+mc1.21.1.jar",
-                    "id": "bxqTIGhS",
+                    "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/sKWZJdbL/modernfix-neoforge-5.29.2+mc1.21.1.jar",
+                    "id": "sKWZJdbL",
                     "parent_id": "nmDcB62a",
                     "hashes": {
-                        "sha512": "360e6f10ca3c88c65d3a579a17990bb9a385221376948e69b07856f71400b283815b746b7e8c844a1cb53830a2bf34fb7d4f2f060fda46a8355f45b3a2b88d90",
-                        "sha1": "394ceee6751bb4139972337828d6b2fb61272a85"
+                        "sha512": "5772379ce63ce857cde1ae6d3d37cb4630604193a660d7f49e2e1bb9e01d4fe70e3233bf9c091a7aa65a747c55cc58b479748fd068723cfe6336e5ad12bd86f1",
+                        "sha1": "c67a981224ddb21df19b08a62e7c30352f1a87da"
                     },
                     "required_dependencies": [],
-                    "size": 643128,
-                    "date_published": "2026-11-28T02:21:22.524510Z"
+                    "size": 633044,
+                    "date_published": "2026-12-26T23:23:27.653144Z"
                 }
             ]
         },
