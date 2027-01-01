@@ -47,7 +47,7 @@ services:
     backups:
         # Daily world backups (docs/guides/local-server-docker.md#automatic-backups). Opt-in:
         # start with `--profile backups` or set COMPOSE_PROFILES=backups; needs server/rcon.env.
-        image: itzg/mc-backup:2026.10.3
+        image: itzg/mc-backup:2026.12.4
         profiles: [backups]
         restart: unless-stopped
         env_file:
