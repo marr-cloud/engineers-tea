@@ -4,6 +4,8 @@ All notable changes to this modpack are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.1.0] - 2027-01-01
+
 ### Added
 
 - Core: Create, Farmer's Delight, Create: Central Kitchen, Create: Enchantment Industry, More Delight, ProjectE (marr-cloud/ProjectE build) with ProjectE Integration, Odyssey Quests, Lootr.
