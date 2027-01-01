@@ -1,16 +1,46 @@
 {
-    "name": "BastionPack",
+    "name": "Engineer's Tea",
     "version": "0.0.0-dev",
     "overrides": [
         "config",
         "defaultconfigs",
         "kubejs",
-        "!kubejs/probe/**"
+        "!kubejs/probe/**",
+        "!kubejs/config/web_server.json",
+        "!config/jei/**",
+        "!config/xaero/**",
+        "!config/spark/**",
+        "!config/sodium-options.json",
+        "!config/sodium-extra-options.json",
+        "!config/sodium-fingerprint.json"
     ],
     "projects": {
         "probejs": {
             "side": "CLIENT",
             "export": false
+        },
+        "create": {
+            "side": "BOTH"
+        },
+        "dungeons-and-taverns": {
+            "side": "BOTH"
+        },
+        "explorify": {
+            "side": "BOTH"
+        },
+        "geckolib": {
+            "side": "BOTH"
+        },
+        "xaeros-minimap": {
+            "side": "BOTH"
+        },
+        "xaeros-world-map": {
+            "side": "BOTH"
+        },
+        "chunky": {
+            "side": "SERVER"
         }
-    }
+    },
+    "author": "meitrix8208",
+    "description": "A relaxed Create pack: build, brew, explore dungeons and beat bosses with friends."
 }
