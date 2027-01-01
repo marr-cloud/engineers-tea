@@ -20,10 +20,11 @@ New Modrinth projects are reviewed manually, which can take days. Until approved
 Do the first release in this order, so 0.1.0 gets a tag, a GitHub Release and a changelog section, and the first Modrinth upload is one you watch:
 
 1. Tag the release: `task release -- 0.1.0` (from `main`, clean tree, non-empty `## [Unreleased]`). CI builds and creates the GitHub Release. It skips Modrinth because the secrets do not exist yet.
-2. Upload by hand so you can see it work:
+2. Upload the `.mrpack` that CI built, by hand so you can see it work. Do not upload a local build: it also packs the config files your own game generated.
 
     ```sh
-    task build VERSION=0.1.0
+    rm -rf build/modrinth
+    gh release download 0.1.0 --pattern "*.mrpack" --dir build/modrinth
     task publish:modrinth -- --version 0.1.0 --dry-run
     task publish:modrinth -- --version 0.1.0
     ```

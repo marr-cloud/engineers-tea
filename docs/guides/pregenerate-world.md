@@ -51,7 +51,7 @@ Vanilla shares one border across dimensions (the Nether gets an eighth of the Ov
 
 Back up the world (see the local server guide's backup section) before the first session.
 
-Measured time and disk for this pack on the host laptop are in [docs/perf/0.1.md](../perf/0.1.md). If generation is too slow for one night, pause and continue the next night.
+Measured time and disk for this pack on the server host are in [docs/perf/0.1.md](../perf/0.1.md). If generation is too slow for one night, pause and continue the next night.
 
 ## Verify it worked
 

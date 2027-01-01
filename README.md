@@ -16,7 +16,7 @@ The pack design is in [docs/design.md](docs/design.md); the current implementati
 
 ## Install
 
-Install with the Modrinth App or Prism Launcher by importing the `.mrpack`. Get it on [Modrinth](https://modrinth.com/modpack/engineers-tea).
+Install with the Modrinth App or Prism Launcher by importing the `.mrpack`. Get it from [GitHub Releases](https://github.com/marr-cloud/engineers-tea/releases).
 
 ## Built with BastionPack
 

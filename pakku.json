@@ -5,7 +5,14 @@
         "config",
         "defaultconfigs",
         "kubejs",
-        "!kubejs/probe/**"
+        "!kubejs/probe/**",
+        "!kubejs/config/web_server.json",
+        "!config/jei/**",
+        "!config/xaero/**",
+        "!config/spark/**",
+        "!config/sodium-options.json",
+        "!config/sodium-extra-options.json",
+        "!config/sodium-fingerprint.json"
     ],
     "projects": {
         "probejs": {

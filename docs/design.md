@@ -33,8 +33,8 @@ Inspirations (ideas only, no mod lists copied):
   NeoForge, Pakku, 100% Modrinth. The one exception is ProjectE, which comes from the
   marr-cloud/ProjectE GitHub release via `task mods:add -- prj --gh marr-cloud/ProjectE`
   (verified to export into the .mrpack).
-- Friends join with Ely.by accounts through ElyPrism; the server runs with
-  `AUTH_SERVER=ely.by` (already supported by the template).
+- Friends join with Microsoft accounts through Prism Launcher; the server has a whitelist
+  (changed 2026-12-31, it was Ely.by).
 - **No Sinytra Connector / Fabric-on-NeoForge mods.** Reliability comes first.
 - BastionPack's mod rule still applies to the base: the template's perf and dev mods stay;
   everything else is content chosen here.
