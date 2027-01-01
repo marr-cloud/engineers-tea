@@ -10,7 +10,7 @@ Use this when you want to play the pack or join its server, and you do not need 
 
 Give the game 4 to 5 GB of RAM (instance Settings, Java, Maximum memory). More is not better: it makes garbage collection slower. Java 21 is bundled by both launchers.
 
-The group server uses Ely.by accounts. Use a launcher with Ely.by login (the host uses ElyPrismLauncher, a Prism Launcher build), sign in with your [Ely.by](https://ely.by) account, then import the pack as above.
+The group server uses **Microsoft accounts**: you need Minecraft: Java Edition. Sign in to [Prism Launcher](https://prismlauncher.org) with that account, then import the pack as above. The server has a whitelist, so send the host your Minecraft name (the one in your profile, not your email or Xbox gamertag) before you join.
 
 ## Join the server
 
