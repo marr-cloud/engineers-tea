@@ -17,7 +17,7 @@
         "groups": {
             "Brass & Steam": {
                 "position": [
-                    40,
+                    0,
                     0
                 ]
             }
@@ -32,7 +32,7 @@
         "autoClaimRewards": false
     },
     "dependencies": [
-        "bs_brass"
+        "ko_press"
     ],
     "tasks": {
         "burner": {

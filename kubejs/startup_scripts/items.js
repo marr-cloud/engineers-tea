@@ -11,6 +11,6 @@ const BOSS_KEY_ITEMS = [
 
 StartupEvents.registry("item", (event) => {
     for (const [id, rarity] of BOSS_KEY_ITEMS) {
-        event.create(id).rarity(rarity);
+        event.create(id).rarity(rarity).fireResistant(true); // a key dropped over lava survives
     }
 });

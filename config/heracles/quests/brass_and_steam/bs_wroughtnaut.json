@@ -36,11 +36,10 @@
     ],
     "tasks": {
         "boss": {
-            "type": "heracles:kill_entity",
-            "entity": {
-                "type": "mowziesmobs:ferrous_wroughtnaut"
-            },
-            "amount": 1
+            "type": "heracles:item",
+            "item": "engineers_tea:wrought_core",
+            "amount": 1,
+            "collection": "AUTOMATIC"
         }
     },
     "rewards": {

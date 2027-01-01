@@ -1,5 +1,5 @@
 {
-    "comment": "Engineer's Tea: boss keys have EMC so they can be duplicated after the first kill; Create intermediates have none (0 removes EMC) so Create lines must be built. Format: ProjectE CustomEMCParser (entries of {id, emc}).",
+    "comment": "Engineer's Tea: boss keys have EMC so they can be duplicated after the first kill; Create intermediates have none (0 removes EMC) so Create lines must be built. Sand, red sand and soul sand have none: Create washing turns them into quartz and gold, a near-free EMC loop. Format: ProjectE CustomEMCParser (entries of {id, emc}).",
     "entries": [
         {
             "id": "engineers_tea:wrought_core",
@@ -59,6 +59,18 @@
         },
         {
             "id": "create:sturdy_sheet",
+            "emc": 0
+        },
+        {
+            "id": "minecraft:sand",
+            "emc": 0
+        },
+        {
+            "id": "minecraft:red_sand",
+            "emc": 0
+        },
+        {
+            "id": "minecraft:soul_sand",
             "emc": 0
         }
     ]

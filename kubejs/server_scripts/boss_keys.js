@@ -18,7 +18,10 @@ function giveKeyOnDeath(boss, key) {
         const entity = event.entity;
         // A plain loop: the players list is a Java list, not a JS array.
         const nearby = [];
-        for (const p of event.level.players) if (p.distanceTo(entity) <= KEY_RANGE) nearby.push(p);
+        for (const p of event.level.players) {
+            // A dead player has already dropped their inventory: a key given now would be lost.
+            if (p.isAlive() && p.distanceTo(entity) <= KEY_RANGE) nearby.push(p);
+        }
         if (nearby.length === 0) {
             entity.block.popItem(Item.of(key));
         } else {
